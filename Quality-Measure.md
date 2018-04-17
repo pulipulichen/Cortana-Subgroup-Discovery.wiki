@@ -15,3 +15,7 @@ Hello, world.
 
 ## Abs t-Test (t stat.)
 Hello, world.
+
+
+## t-Test (p-value)[C]
+Hello, world.
